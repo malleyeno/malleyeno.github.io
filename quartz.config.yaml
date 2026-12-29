@@ -228,6 +228,7 @@ plugins:
         Bluesky: https://bsky.app/profile/malleyeno.bsky.social
         Mastodon: https://tech.lgbt/@malle_yeno
         Twitch: https://www.twitch.tv/malle_yeno
+      message: "Site Text (Excluding Images) © 2027 by Malle Yeno is licensed under CC BY-SA 4.0, all rights reserved on images and media where applicable"
     layout:
       position: footer
       priority: 50
