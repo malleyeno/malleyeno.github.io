@@ -225,8 +225,9 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+        Bluesky: https://bsky.app/profile/malleyeno.bsky.social
+        Mastodon: https://tech.lgbt/@malle_yeno
+        Twitch: https://www.twitch.tv/malle_yeno
     layout:
       position: footer
       priority: 50
