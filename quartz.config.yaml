@@ -228,7 +228,7 @@ plugins:
         Bluesky: https://bsky.app/profile/malleyeno.bsky.social
         Mastodon: https://tech.lgbt/@malle_yeno
         Twitch: https://www.twitch.tv/malle_yeno
-      message: "<a href='https://www.malleyeno.com'><img src='2026-02-24-web_button.png' alt='A web button of Malle'></a> <br>Site Text (Excluding Images) © 2027 by Malle Yeno is licensed under CC BY-SA 4.0 <br>All rights reserved on images and media where applicable"
+      message: "<a href='https://www.malleyeno.com'><img src='/static/2026-02-24-web_button.png' alt='A web button of Malle'></a> <br>Site Text (Excluding Images) © 2027 by Malle Yeno is licensed under CC BY-SA 4.0 <br>All rights reserved on images and media where applicable"
     layout:
       position: footer
       priority: 50
